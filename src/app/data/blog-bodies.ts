@@ -9,6 +9,8 @@ import freelancerKiDe from '../../content/blog/was-bleibt-fuer-it-freelancer.de.
 import freelancerKiEn from '../../content/blog/was-bleibt-fuer-it-freelancer.en.md';
 import kostenrechnungDe from '../../content/blog/lohnt-sich-it-freelancing.de.md';
 import kostenrechnungEn from '../../content/blog/lohnt-sich-it-freelancing.en.md';
+import usaMarktDe from '../../content/blog/usa-als-fruehindikator.de.md';
+import usaMarktEn from '../../content/blog/usa-als-fruehindikator.en.md';
 
 /**
  * Artikeltexte pro Slug — als Markdown zur Buildzeit eingebunden (src/content/blog/<slug>.<lang>.md).
@@ -19,6 +21,7 @@ const BODIES: Record<string, L> = {
   'lizenzrisiko-in-component-libraries': { de: lizenzrisikoDe, en: lizenzrisikoEn },
   'was-bleibt-fuer-it-freelancer': { de: freelancerKiDe, en: freelancerKiEn },
   'lohnt-sich-it-freelancing': { de: kostenrechnungDe, en: kostenrechnungEn },
+  'usa-als-fruehindikator': { de: usaMarktDe, en: usaMarktEn },
 };
 
 // Schlägt beim Prerendern (Build) fehl statt still einen leeren Artikel auszuliefern,
