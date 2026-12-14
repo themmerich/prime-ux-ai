@@ -1,5 +1,19 @@
 [
   {
+    "slug": "usa-als-fruehindikator",
+    "date": "2026-12-14",
+    "readingMinutes": 5,
+    "title": {
+      "de": "Die USA stellen wieder Entwickler ein. (K)ein Grund zu feiern?",
+      "en": "The US Is Hiring Developers Again. Cause for Celebration?"
+    },
+    "excerpt": {
+      "de": "In den USA steigen die Stellenanzeigen für Entwickler wieder, in Deutschland nicht. Was die US-Erholung zeigt, warum Deutschland nicht folgt und was das für Freelancer heißt.",
+      "en": "Developer job postings are rising again in the US, but not in Germany. What the US recovery shows, why Germany isn't following, and what that means for freelancers."
+    },
+    "tags": ["Freelancing", "IT Market", "AI"]
+  },
+  {
     "slug": "lohnt-sich-it-freelancing",
     "date": "2026-11-04",
     "readingMinutes": 9,
